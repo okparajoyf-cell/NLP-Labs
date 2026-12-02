@@ -3,3 +3,5 @@ Six NLP labs from MIVA Open University (MIT8309), run in Google Colab with Pytho
 
 ## Labs
 - [Lab 1: Preprocessing and TF-IDF](Lab1_README.md)
+
+- [Lab 2: Sentiment analysis with Naive Bayes](Lab2_README.md)
