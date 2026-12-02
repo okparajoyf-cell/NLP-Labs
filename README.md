@@ -11,3 +11,5 @@ Six NLP labs from MIVA Open University (MIT8309), run in Google Colab with Pytho
 - [Lab 4: Fine-tuning t5-small](Lab4_README.md)
 
 - [Lab 5: Bias detection and CDA](Lab5_README.md)
+
+- [Lab 6: Hausa SMS capstone](Lab6_README.md)
